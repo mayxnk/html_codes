@@ -1,0 +1,57 @@
+#header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+#mainName{
+    margin-left: 20px;
+}
+
+#searchBar{
+    height: 35px;
+    width:  430px;
+    margin-left: 300px;
+    border-color: white;
+}
+#login{
+    height: 40px;
+    width: 110px;
+    margin-left: 220px;
+    padding: 10px;
+    background-color: #00b386;
+    color: white;
+    border-color: white;
+
+}
+#MainBody{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 65px;
+    margin-left: 400px;
+}
+#text1{
+    font-size: 6em;
+}
+#text2{
+    font-size: 6em;
+    margin-left: 150px;
+}
+#text3{
+    font-size: 1.5em;
+    margin-left: 200px;
+    margin-top: 30px;
+}
+#getStarted{
+    height: 40px;
+    width: 110px;
+    margin-left: 280px;
+    margin-top: 25px;
+    background-color: #00b386;
+    color: white;
+    border-color: white;
+}
+#bottom{
+    padding: 0;
+    margin-left: 140px;
+}

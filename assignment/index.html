@@ -1,0 +1,113 @@
+ 
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <style>
+         body {
+             justify-content: center;
+             align-items: center;
+             height: 100vh;
+             margin: 0;
+             background-color: white;
+         }
+ 
+         #container {
+            margin-top: 200px;
+            margin-left: 400px;
+             display: flex;
+             background-color: black;
+             height: 300px;
+             width: 700px;
+             justify-content: center;
+             transform: rotate(180deg);
+         }
+         #container2 {
+            margin-left: 415px;
+            
+         }
+         #start {
+            background-color: green;
+            color: aliceblue;
+         }
+         #stop {
+            background-color: red;
+            color: aliceblue;
+            margin-left: 233px;
+         }
+         #reset {
+            background-color: blueviolet;
+            color: aliceblue;
+            margin-left: 233px;
+         }
+         .block {
+             width: 100px;
+             margin: 0 5px;
+             transition: height 0.5s ease-in-out;
+             background-color: white;
+             height: 300px; 
+         }
+ 
+         .block:nth-child(1) { background-color: yellow; }
+         .block:nth-child(2) { background-color: orange; }
+         .block:nth-child(3) { background-color: red; }
+         .block:nth-child(4) { background-color: pink; }
+         .block:nth-child(5) { background-color: blueviolet; }
+ 
+         button {
+             margin-top: 20px;
+             padding: 10px;
+             font-size: 16px;
+             cursor: pointer;
+         }
+     </style>
+     <title>Colorful Blocks Music</title>
+ </head>
+ <body>
+     <div id="container">
+         <div class="block"></div>
+         <div class="block"></div>
+         <div class="block"></div>
+         <div class="block"></div>
+         <div class="block"></div>
+     </div>
+     
+        <div id="container2">
+            <button id="start" onclick="start()">Start</button>
+            <button id="reset" onclick="reset()">Reset</button>
+        <button id="stop" onclick="stop()">Stop</button>
+        </div>
+
+     <script>
+         let intervalId;
+ 
+         function start() {
+             intervalId = setInterval(moveBlocks, 500);
+         }
+ 
+         function moveBlocks() {
+             const blocks = document.querySelectorAll('.block');
+             blocks.forEach((block) => {
+                 const randomHeight = Math.floor(Math.random() * 250) + 50;
+                 block.style.height = `${randomHeight}px`;
+             });
+         }
+ 
+         function stop() {
+             clearInterval(intervalId);
+         }
+ 
+         function reset() {
+             const blocks = document.querySelectorAll('.block');
+             stop();
+             blocks.forEach((block) => {
+                 block.style.height = '300px';
+             });
+         }
+     </script>
+ </body>
+ </html>
+
+
+
